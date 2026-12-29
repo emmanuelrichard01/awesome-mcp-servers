@@ -358,6 +358,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://probe.dev/favicon.ico" height="14"/> [Probe.dev](https://mcp.probe.dev) - Professional media analysis and validation MCP server with FFprobe, MediaInfo, and comprehensive reporting capabilities
 - <img src="https://cdn.simpleicons.org/apple/7ED957" height="14"/> [OpenNutrition](https://github.com/deadletterq/mcp-opennutrition) - Search 300,000+ foods, nutrition facts, and barcodes from the OpenNutrition database
 - <img src="https://congressmcp.lawgiver.ai/favicon.svg" height="14"/> [Congress](https://github.com/amurshak/congressMCP) - Query and reeason about legislative data from Congress.gov
+- <img src="https://ultra-news.vercel.app/icon.svg" height="14"/> [Ultra News](https://github.com/emmanuelrichard01/ULTRA-NEWS) - Evidence-first corroborated news intelligence, atomic claim verification, wire-copy syndication collapse, dual timelines, and source trust profiles via zero-auth Streamable HTTP MCP 5.0.0 (`https://ultra-news-emc.koyeb.app/api/v1/mcp`, 13 read-only tools) or local stdio
 
 <br />
 
